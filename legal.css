@@ -1,0 +1,64 @@
+/* 政策与帮助页，以及各语言首页的底部链接。 */
+.footer-with-policies { flex-wrap: wrap; }
+.footer-information { flex: 1 1 620px; text-align: right; }
+.footer-information nav { justify-content: flex-end; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.document-header nav { gap: 24px; }
+.document-header nav a[aria-current="page"], .document-footer nav a[aria-current="page"] { color: var(--blue); }
+.document-main { padding-block: 58px 80px; }
+.document-intro { max-width: 780px; }
+.document-intro h1 { font-size: clamp(36px, 5vw, 54px); letter-spacing: -.04em; margin: 12px 0 20px; }
+.document-summary { color: var(--muted); font-size: 18px; margin-bottom: 18px; }
+.document-meta { font-size: 13px; color: var(--muted); }
+.document-meta span { margin-inline: 10px; }
+.review-note { padding: 18px 22px; margin: 30px 0 44px; background: #f5f8ff; border: 1px solid #dbe5fb; border-left: 3px solid var(--blue); border-radius: 6px; font-size: 14px; }
+.review-note strong { color: #244b9b; }
+.review-note p { margin: 6px 0 0; color: #53647f; }
+.document-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 64px; align-items: start; }
+.document-toc { position: sticky; top: 30px; border-left: 1px solid var(--line); padding-left: 20px; }
+.document-toc > p { margin: 0 0 15px; font-size: 12px; color: var(--muted); }
+.document-toc nav { flex-direction: column; gap: 12px; line-height: 1.65; font-size: 13px; }
+.document-content { min-width: 0; line-height: 1.95; color: #3b4658; overflow-wrap: anywhere; }
+.document-content > :first-child { margin-top: 0; }
+.document-content h2 { color: var(--ink); margin: 44px 0 18px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 23px; line-height: 1.5; letter-spacing: -.02em; }
+.document-content > h2:first-child { border: 0; padding-top: 0; }
+.document-content p { margin-block: 16px; }
+.document-content a { color: #2158d5; text-decoration: underline; text-underline-offset: 3px; }
+.document-content a:hover { color: #173d94; }
+.document-content ul, .document-content ol { padding-left: 24px; }
+.document-content li { margin-block: 10px; padding-left: 4px; }
+.document-content code { font-size: .88em; background: var(--soft); border-radius: 4px; padding: 2px 5px; }
+.table-scroll { max-width: 100%; overflow-x: auto; margin: 22px 0; border: 1px solid var(--line); border-radius: 8px; }
+.table-scroll:focus-visible { outline: 3px solid #6391ff; outline-offset: 4px; }
+.document-content table { border-collapse: collapse; width: 100%; text-align: left; font-size: 14px; line-height: 1.85; }
+.document-content th { background: var(--soft); color: var(--ink); font-weight: 600; }
+.document-content td, .document-content th { vertical-align: top; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.document-content tr:last-child td { border-bottom: 0; }
+.document-content td:first-child { width: 145px; min-width: 100px; font-weight: 500; color: var(--ink); }
+.review-pending { background: #fff5df; color: #79521b; padding: 3px 5px; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.document-footer { flex-wrap: wrap; color: var(--muted); }
+.document-footer nav { flex-wrap: wrap; font-size: 13px; gap: 16px 24px; }
+.skip-link { position: absolute; left: 20px; top: -100px; background: white; color: var(--blue); padding: 12px 18px; z-index: 10; }
+.skip-link:focus { top: 10px; }
+@media (max-width: 900px) {
+  .document-layout { grid-template-columns: 180px minmax(0, 1fr); gap: 28px; }
+  .document-header { gap: 16px; }
+  .document-header nav { gap: 16px; }
+}
+@media (max-width: 640px) {
+  .footer-information { flex-basis: 100%; text-align: left; }
+  .footer-information nav { justify-content: flex-start; gap: 10px 18px; }
+  .document-header { height: auto; min-height: 76px; flex-wrap: wrap; padding-block: 18px; }
+  .document-header > .header-link { margin-left: auto; }
+  .document-header nav { display: flex; order: 3; width: 100%; padding-top: 8px; gap: 24px; }
+  .document-main { padding-block: 30px 48px; }
+  .document-summary { font-size: 16px; }
+  .review-note { margin-block: 24px 30px; padding: 15px 17px; }
+  .document-layout { display: block; }
+  .document-toc { position: static; margin-bottom: 30px; padding: 18px; border: 1px solid var(--line); border-radius: 6px; }
+  .document-toc nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
+  .document-content { font-size: 15px; }
+  .document-content h2 { font-size: 21px; margin-top: 32px; }
+  .document-content td, .document-content th { padding: 11px 12px; }
+  .document-content td:first-child { width: 100px; }
+  .document-footer nav { width: 100%; order: 3; }
+}
