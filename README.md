@@ -29,8 +29,8 @@
 Prefer to explore an existing design? [Download the sample house](https://raw.githubusercontent.com/modraup/ModraUp/main/assets/SmallHouse.osk3d) and open it in ModraUp.
 
 <p align="center">
-  <a href="https://app.modraup.com/"><img src="assets/readme/ipad.png" width="49%" alt="Model on iPad with touch gestures and Apple Pencil"></a>
-  <a href="https://app.modraup.com/"><img src="assets/readme/cloud.svg" width="49%" alt="Open and save models with Google Drive or OneDrive"></a>
+  <a href="https://app.modraup.com/"><img src="assets/readme/ipad-rounded.png" width="49%" alt="Model on iPad with touch gestures and Apple Pencil"></a>
+  <a href="https://app.modraup.com/"><img src="assets/readme/cloud-rounded.png" width="49%" alt="Open and save models with Google Drive or OneDrive"></a>
 </p>
 
 The web app uses the same modeling engine as the desktop app. You can work with local files or connect cloud storage. On smartphones, you can view models but editing requires a computer or iPad.
