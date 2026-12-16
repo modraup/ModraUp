@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" rx="24" fill="#dfF5f1"/>
+<path d="M152 155a46 46 0 0 1 46-46 70 70 0 0 1 134-12 52 52 0 1 1 5 103H199a47 47 0 0 1-47-45Z" fill="white" stroke="#268786" stroke-width="3"/>
+<path d="M253 170v-62m-24 24 24-24 24 24" fill="none" stroke="#16a08d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(405 135) rotate(10)" stroke="#193e80" stroke-width="2"><path d="M-60 -58H14L52 -20V115H-60Z" fill="#86adff"/><path d="M14 -58V-20H52" fill="white"/><g transform="translate(-4 3)">
+<polygon fill="#dce7fd" points="-33,52.52 0,67.04 0,29.04 -33,14.52"/>
+<polygon fill="#98b6ea" points="0,67.04 33,52.52 33,14.52 0,29.04"/>
+<polygon fill="#ffffff" points="0,0 33,14.52 0,29.04 -33,14.52"/>
+</g></g>
+<text x="35" y="312" font-size="36" font-weight="700" fill="#124f53">Open and save in the cloud</text>
+<text x="36" y="358" font-size="22" font-weight="400" fill="#236765">Connect Google Drive or OneDrive.</text>
+</svg>
