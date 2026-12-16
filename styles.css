@@ -37,6 +37,9 @@ html:is([lang=ja],[lang=ko]) h1{letter-spacing:-1px}
 @media(max-width:360px){.header .brand img{width:123.75px;height:30px}}
 /* Equal-sized release download buttons, stacked on small screens. */
 .hero-actions{flex-wrap:wrap}
+.hero-actions .web-launch{flex-direction:column;padding:10px 28px;font-size:16px;line-height:1.4;gap:2px}
+.web-launch small{font-size:12px;font-weight:400}
+@media(max-width:640px){.hero-actions .web-launch{flex-basis:100%}.hero-actions:has(.web-launch) .secondary{flex:1;padding-inline:8px;text-align:center}}
 .download-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;scroll-margin-top:100px}
 .download-actions .button{flex-direction:column;gap:3px;text-align:center;min-width:0;height:100%;overflow-wrap:anywhere}
 @media(max-width:640px){.download-actions{grid-template-columns:1fr}}
