@@ -29,7 +29,7 @@
 Prefer to explore an existing design? [Download the sample house](https://raw.githubusercontent.com/modraup/ModraUp/main/assets/SmallHouse.osk3d) and open it in ModraUp.
 
 <p align="center">
-  <a href="https://app.modraup.com/"><img src="assets/readme/ipad.svg" width="49%" alt="Model on iPad with touch gestures and Apple Pencil"></a>
+  <a href="https://app.modraup.com/"><img src="assets/readme/ipad.png" width="49%" alt="Model on iPad with touch gestures and Apple Pencil"></a>
   <a href="https://app.modraup.com/"><img src="assets/readme/cloud.svg" width="49%" alt="Open and save models with Google Drive or OneDrive"></a>
 </p>
 
