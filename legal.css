@@ -17,6 +17,7 @@
 .document-toc { position: sticky; top: 30px; border-left: 1px solid var(--line); padding-left: 20px; }
 .document-toc > p { margin: 0 0 15px; font-size: 12px; color: var(--muted); }
 .document-toc nav { flex-direction: column; gap: 12px; line-height: 1.65; font-size: 13px; }
+.document-toc a { overflow-wrap: anywhere; }
 .document-content { min-width: 0; line-height: 1.95; color: #3b4658; overflow-wrap: anywhere; }
 .document-content > :first-child { margin-top: 0; }
 .document-content h2 { color: var(--ink); margin: 44px 0 18px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 23px; line-height: 1.5; letter-spacing: -.02em; }
@@ -26,6 +27,7 @@
 .document-content a:hover { color: #173d94; }
 .document-content ul, .document-content ol { padding-left: 24px; }
 .document-content li { margin-block: 10px; padding-left: 4px; }
+.document-content .license-text { margin: 14px 0 22px; padding: 16px 18px; background: var(--soft); border: 1px solid var(--line); border-radius: 6px; font-size: 12.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; color: #3b4658; }
 .document-content code { font-size: .88em; background: var(--soft); border-radius: 4px; padding: 2px 5px; }
 .table-scroll { max-width: 100%; overflow-x: auto; margin: 22px 0; border: 1px solid var(--line); border-radius: 8px; }
 .table-scroll:focus-visible { outline: 3px solid #6391ff; outline-offset: 4px; }
@@ -41,15 +43,15 @@
 .skip-link:focus { top: 10px; }
 @media (max-width: 900px) {
   .document-layout { grid-template-columns: 180px minmax(0, 1fr); gap: 28px; }
-  .document-header { gap: 16px; }
-  .document-header nav { gap: 16px; }
+  /* Four links do not fit beside the brand: the links take their own row. */
+  .document-header { height: auto; min-height: 76px; flex-wrap: wrap; padding-block: 18px; gap: 16px; }
+  .document-header > .header-link { margin-left: auto; }
+  .document-header nav { display: flex; order: 3; width: 100%; padding-top: 8px; gap: 8px 24px; flex-wrap: wrap; }
+  .document-header nav a { white-space: nowrap; }
 }
 @media (max-width: 640px) {
   .footer-information { flex-basis: 100%; text-align: left; }
   .footer-information nav { justify-content: flex-start; gap: 10px 18px; }
-  .document-header { height: auto; min-height: 76px; flex-wrap: wrap; padding-block: 18px; }
-  .document-header > .header-link { margin-left: auto; }
-  .document-header nav { display: flex; order: 3; width: 100%; padding-top: 8px; gap: 24px; }
   .document-main { padding-block: 30px 48px; }
   .document-summary { font-size: 16px; }
   .review-note { margin-block: 24px 30px; padding: 15px 17px; }
